@@ -79,7 +79,7 @@ class Book(View):
                 context = {'form': BookingForm(), 'token': token}
                 return render(request, 'restaurant/book.html', context)
         context = {'form': form, 'token': token}
-        return render(request, 'restaurant/book.html', )
+        return render(request, self.template_name, context)
 
 
 def bookings(request):

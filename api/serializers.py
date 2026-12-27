@@ -4,6 +4,7 @@ from restaurant.models import Menu, Booking
 
 
 class BookingSerializer(serializers.ModelSerializer):
+    no_of_guests = serializers.IntegerField(min_value=1, required=False)
 
     class Meta:
         model = Booking
